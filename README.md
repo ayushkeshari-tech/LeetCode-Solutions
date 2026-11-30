@@ -43,9 +43,10 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 <!-- TOPIC-INDEX-START -->
 
-### Arrays (9)
+### Arrays (10)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
+- [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
 - [0105 Construct Binary Tree from Preorder and Inorder Traversal](./Trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal) (Medium)
 - [0106 Construct Binary Tree from Inorder and Postorder Traversal](./Trees/0106-construct-binary-tree-from-inorder-and-postorder-traversal) (Medium)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
@@ -63,9 +64,10 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0508 Most Frequent Subtree Sum](./Trees/0508-most-frequent-subtree-sum) (Medium)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Two-Pointers-Sliding-Window (6)
+### Two-Pointers-Sliding-Window (7)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
+- [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
@@ -88,9 +90,10 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
 
-### Sorting (4)
+### Sorting (5)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
+- [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
 - [0414 Third Maximum Number](./Arrays/0414-third-maximum-number) (Easy)
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
 
