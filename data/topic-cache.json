@@ -310,5 +310,17 @@
       "Quicksort",
       "Bubble Sort"
     ]
+  },
+  "intersection-of-two-arrays-ii": {
+    "id": "350",
+    "title": "Intersection of Two Arrays II",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Two Pointers",
+      "Binary Search",
+      "Sorting"
+    ]
   }
 }
