@@ -322,5 +322,17 @@
       "Binary Search",
       "Sorting"
     ]
+  },
+  "intersection-of-two-arrays": {
+    "id": "349",
+    "title": "Intersection of Two Arrays",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Two Pointers",
+      "Binary Search",
+      "Sorting"
+    ]
   }
 }
