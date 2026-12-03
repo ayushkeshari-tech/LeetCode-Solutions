@@ -334,5 +334,15 @@
       "Binary Search",
       "Sorting"
     ]
+  },
+  "balanced-binary-tree": {
+    "id": "110",
+    "title": "Balanced Binary Tree",
+    "difficulty": "Easy",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
   }
 }
