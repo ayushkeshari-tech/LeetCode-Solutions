@@ -60,18 +60,20 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 ### Strings (1)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Hashing (6)
+### Hashing (7)
 - [0105 Construct Binary Tree from Preorder and Inorder Traversal](./Trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal) (Medium)
 - [0106 Construct Binary Tree from Inorder and Postorder Traversal](./Trees/0106-construct-binary-tree-from-inorder-and-postorder-traversal) (Medium)
+- [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0508 Most Frequent Subtree Sum](./Trees/0508-most-frequent-subtree-sum) (Medium)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Two-Pointers-Sliding-Window (9)
+### Two-Pointers-Sliding-Window (10)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
 - [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
+- [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
@@ -79,9 +81,10 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
-### LinkedList (4)
+### LinkedList (5)
 - [0021 Merge Two Sorted Lists](./LinkedList/0021-merge-two-sorted-lists) (Easy)
 - [0083 Remove Duplicates from Sorted List](./LinkedList/0083-remove-duplicates-from-sorted-list) (Easy)
+- [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0328 Odd Even Linked List](./LinkedList/0328-odd-even-linked-list) (Medium)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
@@ -167,22 +170,3 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
-## Linked List
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
-## Two Pointers
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
-## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
-| [0141-linked-list-cycle](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
-<!---LeetCode Topics End-->
