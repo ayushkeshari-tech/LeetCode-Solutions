@@ -60,23 +60,25 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 ### Strings (1)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Hashing (8)
+### Hashing (9)
 - [0105 Construct Binary Tree from Preorder and Inorder Traversal](./Trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal) (Medium)
 - [0106 Construct Binary Tree from Inorder and Postorder Traversal](./Trees/0106-construct-binary-tree-from-inorder-and-postorder-traversal) (Medium)
 - [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0142 Linked List Cycle II](./LinkedList/0142-linked-list-cycle-ii) (Medium)
+- [0202 Happy Number](./Two-Pointers-Sliding-Window/0202-happy-number) (Easy)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0508 Most Frequent Subtree Sum](./Trees/0508-most-frequent-subtree-sum) (Medium)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Two-Pointers-Sliding-Window (11)
+### Two-Pointers-Sliding-Window (12)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
 - [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
 - [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0142 Linked List Cycle II](./LinkedList/0142-linked-list-cycle-ii) (Medium)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
+- [0202 Happy Number](./Two-Pointers-Sliding-Window/0202-happy-number) (Easy)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
@@ -159,6 +161,9 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 ### Matrix (1)
 - [3417 Zigzag Grid Traversal With Skip](./Matrix/3417-zigzag-grid-traversal-with-skip) (Easy)
 
+### Math (1)
+- [0202 Happy Number](./Two-Pointers-Sliding-Window/0202-happy-number) (Easy)
+
 ### Bit-Manipulation (1)
 - [2220 Minimum Bit Flips to Convert Number](./Bit-Manipulation/2220-minimum-bit-flips-to-convert-number) (Easy)
 
@@ -175,22 +180,3 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
-## Math
-|  |
-| ------- |
-| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
-## Two Pointers
-|  |
-| ------- |
-| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
-## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
-| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
-<!---LeetCode Topics End-->

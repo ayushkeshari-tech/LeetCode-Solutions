@@ -366,5 +366,16 @@
       "Two Pointers",
       "Floyd's Cycle Finding Algorithm"
     ]
+  },
+  "happy-number": {
+    "id": "202",
+    "title": "Happy Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "Two Pointers",
+      "Floyd's Cycle Finding Algorithm"
+    ]
   }
 }
