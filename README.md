@@ -174,3 +174,23 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0202-happy-number) |
+<!---LeetCode Topics End-->
