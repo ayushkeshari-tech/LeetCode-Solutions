@@ -43,13 +43,14 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 <!-- TOPIC-INDEX-START -->
 
-### Arrays (12)
+### Arrays (13)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
 - [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
 - [0105 Construct Binary Tree from Preorder and Inorder Traversal](./Trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal) (Medium)
 - [0106 Construct Binary Tree from Inorder and Postorder Traversal](./Trees/0106-construct-binary-tree-from-inorder-and-postorder-traversal) (Medium)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
+- [0287 Find the Duplicate Number](./Binary-Search/0287-find-the-duplicate-number) (Medium)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0414 Third Maximum Number](./Arrays/0414-third-maximum-number) (Easy)
@@ -71,7 +72,7 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0508 Most Frequent Subtree Sum](./Trees/0508-most-frequent-subtree-sum) (Medium)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Two-Pointers-Sliding-Window (12)
+### Two-Pointers-Sliding-Window (13)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
 - [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
@@ -79,6 +80,7 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0142 Linked List Cycle II](./LinkedList/0142-linked-list-cycle-ii) (Medium)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
 - [0202 Happy Number](./Two-Pointers-Sliding-Window/0202-happy-number) (Easy)
+- [0287 Find the Duplicate Number](./Binary-Search/0287-find-the-duplicate-number) (Medium)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
@@ -100,8 +102,9 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0589 N-ary Tree Preorder Traversal](./Trees/0589-n-ary-tree-preorder-traversal) (Easy)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
-### Binary-Search (4)
+### Binary-Search (5)
 - [0167 Two Sum II - Input Array Is Sorted](./Binary-Search/0167-two-sum-ii-input-array-is-sorted) (Medium)
+- [0287 Find the Duplicate Number](./Binary-Search/0287-find-the-duplicate-number) (Medium)
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
@@ -164,7 +167,8 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 ### Math (1)
 - [0202 Happy Number](./Two-Pointers-Sliding-Window/0202-happy-number) (Easy)
 
-### Bit-Manipulation (1)
+### Bit-Manipulation (2)
+- [0287 Find the Duplicate Number](./Binary-Search/0287-find-the-duplicate-number) (Medium)
 - [2220 Minimum Bit Flips to Convert Number](./Bit-Manipulation/2220-minimum-bit-flips-to-convert-number) (Easy)
 
 <!-- TOPIC-INDEX-END -->

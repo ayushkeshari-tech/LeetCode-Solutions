@@ -377,5 +377,18 @@
       "Two Pointers",
       "Floyd's Cycle Finding Algorithm"
     ]
+  },
+  "find-the-duplicate-number": {
+    "id": "287",
+    "title": "Find the Duplicate Number",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Bit Manipulation",
+      "Pigeonhole Principle",
+      "Floyd's Cycle Finding Algorithm"
+    ]
   }
 }
