@@ -72,7 +72,7 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0508 Most Frequent Subtree Sum](./Trees/0508-most-frequent-subtree-sum) (Medium)
 - [0572 Subtree of Another Tree](./Trees/0572-subtree-of-another-tree) (Easy)
 
-### Two-Pointers-Sliding-Window (13)
+### Two-Pointers-Sliding-Window (14)
 - [0015 3Sum](./Two-Pointers-Sliding-Window/0015-3sum) (Medium)
 - [0016 3Sum Closest](./Two-Pointers-Sliding-Window/0016-3sum-closest) (Medium)
 - [0075 Sort Colors](./Two-Pointers-Sliding-Window/0075-sort-colors) (Medium)
@@ -84,15 +84,17 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0349 Intersection of Two Arrays](./Binary-Search/0349-intersection-of-two-arrays) (Easy)
 - [0350 Intersection of Two Arrays II](./Binary-Search/0350-intersection-of-two-arrays-ii) (Easy)
 - [0713 Subarray Product Less Than K](./Binary-Search/0713-subarray-product-less-than-k) (Medium)
+- [0876 Middle of the Linked List](./LinkedList/0876-middle-of-the-linked-list) (Easy)
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
-### LinkedList (6)
+### LinkedList (7)
 - [0021 Merge Two Sorted Lists](./LinkedList/0021-merge-two-sorted-lists) (Easy)
 - [0083 Remove Duplicates from Sorted List](./LinkedList/0083-remove-duplicates-from-sorted-list) (Easy)
 - [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0142 Linked List Cycle II](./LinkedList/0142-linked-list-cycle-ii) (Medium)
 - [0328 Odd Even Linked List](./LinkedList/0328-odd-even-linked-list) (Medium)
+- [0876 Middle of the Linked List](./LinkedList/0876-middle-of-the-linked-list) (Easy)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
 ### Stack-Queue (5)
@@ -185,14 +187,3 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 
 
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
-<!---LeetCode Topics End-->

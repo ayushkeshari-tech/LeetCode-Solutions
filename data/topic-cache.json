@@ -390,5 +390,14 @@
       "Pigeonhole Principle",
       "Floyd's Cycle Finding Algorithm"
     ]
+  },
+  "middle-of-the-linked-list": {
+    "id": "876",
+    "title": "Middle of the Linked List",
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ]
   }
 }
