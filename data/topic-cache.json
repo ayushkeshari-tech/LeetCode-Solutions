@@ -410,5 +410,14 @@
       "Stack",
       "Recursion"
     ]
+  },
+  "reverse-linked-list": {
+    "id": "206",
+    "title": "Reverse Linked List",
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Recursion"
+    ]
   }
 }

@@ -89,11 +89,12 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
 - [2130 Maximum Twin Sum of a Linked List](./LinkedList/2130-maximum-twin-sum-of-a-linked-list) (Medium)
 
-### LinkedList (8)
+### LinkedList (9)
 - [0021 Merge Two Sorted Lists](./LinkedList/0021-merge-two-sorted-lists) (Easy)
 - [0083 Remove Duplicates from Sorted List](./LinkedList/0083-remove-duplicates-from-sorted-list) (Easy)
 - [0141 Linked List Cycle](./LinkedList/0141-linked-list-cycle) (Easy)
 - [0142 Linked List Cycle II](./LinkedList/0142-linked-list-cycle-ii) (Medium)
+- [0206 Reverse Linked List](./LinkedList/0206-reverse-linked-list) (Easy)
 - [0234 Palindrome Linked List](./LinkedList/0234-palindrome-linked-list) (Easy)
 - [0328 Odd Even Linked List](./LinkedList/0328-odd-even-linked-list) (Medium)
 - [0876 Middle of the Linked List](./LinkedList/0876-middle-of-the-linked-list) (Easy)
@@ -123,10 +124,11 @@ I'm still learning, making mistakes, and improving with every problem I solve. I
 - [0414 Third Maximum Number](./Arrays/0414-third-maximum-number) (Easy)
 - [0977 Squares of a Sorted Array](./Two-Pointers-Sliding-Window/0977-squares-of-a-sorted-array) (Easy)
 
-### Recursion-Backtracking (4)
+### Recursion-Backtracking (5)
 - [0021 Merge Two Sorted Lists](./LinkedList/0021-merge-two-sorted-lists) (Easy)
 - [0105 Construct Binary Tree from Preorder and Inorder Traversal](./Trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal) (Medium)
 - [0106 Construct Binary Tree from Inorder and Postorder Traversal](./Trees/0106-construct-binary-tree-from-inorder-and-postorder-traversal) (Medium)
+- [0206 Reverse Linked List](./LinkedList/0206-reverse-linked-list) (Easy)
 - [0234 Palindrome Linked List](./LinkedList/0234-palindrome-linked-list) (Easy)
 
 ### Trees (18)
