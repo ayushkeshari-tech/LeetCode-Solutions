@@ -93,3 +93,11 @@ I'm continuously learning, practicing, and improving. Every problem is an opport
 **Learn Every Day. Solve One More Problem. Keep Improving.**
 
 ⭐ If you find this repository useful, consider giving it a star!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/ayushkeshari-tech/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+<!---LeetCode Topics End-->
